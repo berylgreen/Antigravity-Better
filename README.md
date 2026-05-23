@@ -53,6 +53,7 @@ You can freely customize this HTML file to build your own features. Following ou
 ### Release Timeline (Partial)
 
 - **v0.2.10**: Fixes the Undo icon rendering issue in conversations by allowing the required Google resources in the Content Security Policy. The fix proposal came from hanliangwei.
+- **v0.2.10**: Adds a default-off `Submit` auto-click option to the existing auto-accept settings group.
 - **v0.2.9**: Fixes accidental auto-clicks on conversation titles when creating a new conversation by skipping title buttons that carry both `title` and `grow`.
 - **v0.2.8**: Fixes the app version string that was still shown as `0.2.2`, and aligns documentation version info.
 - **v0.2.7**: Enhances update checks with dual-source fallback (GitHub API + backup API), shows current/remote version comparison, adds a download entry, and introduces an auto-dismiss system tool for corrupted-install warnings.

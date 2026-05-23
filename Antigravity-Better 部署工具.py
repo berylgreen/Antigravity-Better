@@ -20,6 +20,7 @@ TARGET_SEARCH_PATHS = [
     Path(os.environ.get("ProgramFiles", "C:\\Program Files")) / "Antigravity" / "resources" / "app" / "out" / "vs" / "code" / "electron-browser" / "workbench",
     Path(os.environ.get("ProgramFiles(x86)", "C:\\Program Files (x86)")) / "Antigravity" / "resources" / "app" / "out" / "vs" / "code" / "electron-browser" / "workbench",
     Path("D:\\Program Files") / "Antigravity" / "resources" / "app" / "out" / "vs" / "code" / "electron-browser" / "workbench",
+    Path.home() / "AppData" / "Local" / "Programs" / "Antigravity IDE" / "resources" / "app" / "out" / "vs" / "code" / "electron-browser" / "workbench",
 ]
 
 TARGET_FILENAME = "workbench.html"
